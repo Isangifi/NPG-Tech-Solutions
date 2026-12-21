@@ -1,16 +1,16 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 
-// Approved copy (PRD). Only this page uses the values, so they live here.
+// Approved copy (NPG About page update, 2026-12). Only this page uses the values, so they live here.
 const values = [
   { name: 'Integrity', text: 'We act honestly, communicate transparently and take responsibility for our commitments.' },
   {
     name: 'Practical Problem-Solving',
-    text: 'We focus on understanding the real issue and developing solutions that serve a clear purpose.',
+    text: 'We focus on understanding the real issues and developing solutions that serve a purpose.',
   },
   {
     name: 'Excellence and Quality',
-    text: 'We aim to deliver work that is thoughtful, functional, dependable, and continually improved.',
+    text: 'We aim to deliver work that is thoughtful, functional, dependable and continuously improved.',
   },
   {
     name: 'Collaboration',
@@ -18,11 +18,11 @@ const values = [
   },
   {
     name: 'Accountability',
-    text: 'We take ownership of assigned responsibilities, agreed timelines and the quality of our work.',
+    text: 'We take ownership of assigned responsibilities and the quality of our work.',
   },
   {
     name: 'Learning and Innovation',
-    text: 'We remain curious, develop our capabilities and apply appropriate new ideas and tools.',
+    text: 'We remain curious, develop our capabilities and apply appropriate ideas and tools.',
   },
 ];
 const pad = (n: number) => String(n).padStart(2, '0');
@@ -31,34 +31,117 @@ const pad = (n: number) => String(n).padStart(2, '0');
 <!-- No cta prop: the footer's default closing CTA is the approved wording. -->
 <BaseLayout
   title="About"
-  description="NPG Tech Solutions is a technology solutions organisation focused on solving practical problems through digital development, technical thinking and collaborative execution."
+  description="NPG Tech Solutions is a technology solutions organisation focused on helping individuals, businesses and organisations address practical challenges through technology, digital development and creative services."
 >
   <!-- ============ PAGE INTRO ============ -->
   <section class="page-hero" aria-labelledby="page-title" data-island-label="About">
     <div class="page-hero__bg" aria-hidden="true"><span class="page-hero__grid"></span></div>
     <div class="container page-hero__copy">
-      <p class="eyebrow" data-reveal="up">Who we are</p>
-      <h1 id="page-title" class="h-display" data-split>About NPG</h1>
+      <p class="eyebrow" data-reveal="up">About NPG</p>
+      <h1 id="page-title" class="h-display" data-split>Technology Built Around Real Needs.</h1>
       <p class="lead" data-reveal="up">
-        NPG Tech Solutions is a technology solutions organisation focused on solving practical problems through digital
-        development, technical thinking and collaborative execution. We work to understand the needs of individuals,
-        businesses and organisations and translate those needs into useful technology solutions. We believe technology
-        has the greatest value when it addresses a real challenge, improves a process, or creates a better way to do
-        something.
+        NPG Tech Solutions is a technology solutions organisation focused on helping individuals, businesses and
+        organisations address practical challenges through technology, digital development and creative services.
+      </p>
+      <div class="intro__more" data-reveal="up">
+        <p>
+          We combine technical problem-solving, purposeful development, and creative thinking to deliver solutions that
+          meet real needs, improve processes, and support digital growth.
+        </p>
+        <p>
+          We take a practical, thoughtful approach: understanding each challenge, finding the right solution, and
+          bringing together the skills and resources to make a meaningful difference.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ OUR STORY ============ -->
+  <section class="section" aria-labelledby="story-title" data-island-label="Our story">
+    <div class="container split">
+      <div class="split__head">
+        <p class="eyebrow" data-reveal="up">Our story</p>
+        <h2 id="story-title" class="h-section" data-split>An Idea Driven by Possibility.</h2>
+      </div>
+      <div class="split__copy" data-reveal="up">
+        <p>
+          NPG Tech Solutions began with the idea of bringing technically minded people together to solve problems,
+          share skills and build useful solutions through technology.
+        </p>
+        <p>
+          Driven by the desire to address real-world challenges, build a sustainable technology enterprise and create
+          opportunities for talented individuals, that idea gradually evolved into an organisation with a broader
+          purpose.
+        </p>
+        <p>
+          Today, NPG brings together technology, digital development and creative services to help individuals and
+          businesses turn their needs and ideas into practical solutions.
+        </p>
+        <p>
+          As we grow, we remain committed to building meaningful relationships, strengthening our capabilities and
+          creating opportunities to do more through technology.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHAT WE DO ============ -->
+  <section class="section section--surface" aria-labelledby="do-title" data-island-label="What we do">
+    <div class="container">
+      <div class="section-head section-head--center">
+        <h2 id="do-title" class="h-section" data-split>What We Do</h2>
+      </div>
+      <div class="practices" data-stagger="150">
+        <article class="practice" aria-labelledby="do-tech-title" data-reveal="up">
+          <h3 id="do-tech-title" class="practice__title">Technology and Development</h3>
+          <p>
+            We develop and implement technology solutions that help individuals and businesses address technical
+            challenges, improve processes and achieve their digital objectives.
+          </p>
+          <p>
+            Our work covers web development, software and custom digital solutions, business automation, and IT
+            solutions and technical support.
+          </p>
+        </article>
+        <article class="practice" aria-labelledby="do-creative-title" data-reveal="up">
+          <h3 id="do-creative-title" class="practice__title">Design and Creative</h3>
+          <p>
+            We help businesses communicate, engage and establish their digital presence through thoughtful design and
+            creative services.
+          </p>
+          <p>
+            Our work includes UI/UX design, graphic design, video editing and social media management, helping clients
+            develop visual identities, communicate effectively and maintain a consistent digital presence.
+          </p>
+        </article>
+      </div>
+      <p class="practices__more" data-reveal="up">
+        <a href="/services" class="link-arrow">See our services <span aria-hidden="true">→</span></a>
       </p>
     </div>
   </section>
 
   <!-- ============ HOW WE OPERATE ============ -->
-  <section class="section operate" aria-labelledby="operate-title" data-island-label="How we operate">
-    <div class="container operate__inner">
-      <h2 id="operate-title" class="h-section" data-split>How we operate</h2>
-      <p class="operate__copy" data-reveal="up">
-        NPG operates as a solutions-focused organisation. We identify opportunities, engage with clients, define project
-        requirements and coordinate the people and resources needed to deliver agreed work. Alongside this operating
-        model, we are developing a collaborative network of people who can contribute to suitable projects as the
-        organisation grows.
-      </p>
+  <section class="section" aria-labelledby="operate-title" data-island-label="How we operate">
+    <div class="container split">
+      <div class="split__head">
+        <h2 id="operate-title" class="h-section" data-split>How We Operate</h2>
+      </div>
+      <div class="split__copy" data-reveal="up">
+        <p>
+          NPG operates as a solution-focused organisation. We begin by understanding the needs of our clients,
+          identifying project requirements and determining suitable approaches to each challenge.
+        </p>
+        <p>
+          Depending on the nature of the project, we organise the necessary technical and creative resources, coordinate
+          responsibilities and work towards delivering an appropriate solution.
+        </p>
+        <p>
+          We are also developing a collaborative network of skilled individuals who can contribute their expertise to
+          selected projects as the organisation grows.
+        </p>
+        <p>Our priority is to maintain a practical, accountable and quality-conscious approach to every engagement.</p>
+      </div>
     </div>
   </section>
 
@@ -70,16 +153,16 @@ const pad = (n: number) => String(n).padStart(2, '0');
         <article class="statement" aria-labelledby="mission-title" data-reveal="up">
           <h2 id="mission-title" class="statement__label">Our mission</h2>
           <p class="statement__text">
-            To solve practical problems by delivering accessible, useful and dependable technology solutions through
-            technical capability, collaboration and continuous improvement.
+            To solve practical problems by delivering accessible, useful and dependable technology and digital solutions
+            through technical capability, creativity, collaboration and continuous improvement.
           </p>
         </article>
         <article class="statement" aria-labelledby="vision-title" data-reveal="up">
           <h2 id="vision-title" class="statement__label">Our vision</h2>
           <p class="statement__text">
             To become a trusted technology solutions organisation known for turning ideas and challenges into practical
-            solutions, while building a strong network of capable people who contribute to meaningful technology
-            projects.
+            solutions, while building a strong network of capable people who contribute to meaningful projects and
+            innovation.
           </p>
         </article>
       </div>
@@ -90,7 +173,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
   <section class="section values" aria-labelledby="values-title" data-island-label="Core values">
     <div class="container">
       <div class="section-head section-head--center">
-        <h2 id="values-title" class="h-section" data-split>Core values</h2>
+        <h2 id="values-title" class="h-section" data-split>Our Core Values</h2>
       </div>
       <ul role="list" class="values__grid" data-stagger="90">
         {
@@ -108,37 +191,91 @@ const pad = (n: number) => String(n).padStart(2, '0');
     </div>
   </section>
 
-  <!-- ============ CLOSING STATEMENT ============ -->
-  <section class="section section--surface closing" aria-label="Looking ahead">
-    <div class="container">
+  <!-- ============ OUR DIRECTION ============ -->
+  <section class="section section--surface closing" aria-labelledby="direction-title" data-island-label="Our direction">
+    <div class="container closing__inner">
+      <h2 id="direction-title" class="eyebrow" data-reveal="up">Our direction</h2>
       <p class="closing__text" data-reveal="up">
-        We are building NPG with a long&#8209;term view: delivering value to clients today while creating the structure,
-        relationships and capabilities needed for greater work tomorrow.
+        We are building NPG with a long&#8209;term view: delivering value to clients today while developing the
+        structure, relationships and capabilities needed for greater work tomorrow.
       </p>
+      <p class="closing__tagline" data-reveal="up">Understand the problem. Build the solution. Create value.</p>
     </div>
   </section>
 </BaseLayout>
 
 <style>
-  /* ---------- How we operate ----------
+  /* ---------- Intro: the two supporting paragraphs under the lead ---------- */
+  .intro__more {
+    display: grid;
+    gap: var(--space-3);
+    max-width: 40rem;
+    margin-top: var(--space-4);
+    color: var(--color-muted);
+    line-height: 1.7;
+  }
+
+  /* ---------- Our story and How we operate ----------
      Heading left, copy right from 48rem (same pattern as Working principles on How We Work). */
-  .operate__inner {
+  .split {
     display: grid;
     gap: var(--space-4);
     max-width: 64rem;
   }
   @media (min-width: 48rem) {
-    .operate__inner {
-      grid-template-columns: minmax(0, 15rem) minmax(0, 1fr);
+    .split {
+      grid-template-columns: minmax(0, 17rem) minmax(0, 1fr);
       column-gap: var(--space-8);
       align-items: start;
     }
   }
-  .operate__copy {
+  .split__head {
+    display: grid;
+    gap: var(--space-3);
+  }
+  .split__copy {
+    display: grid;
+    gap: var(--space-4);
+    max-width: 44rem;
     font-size: var(--text-lg);
     line-height: 1.7;
     color: var(--color-text);
-    max-width: 44rem;
+  }
+
+  /* ---------- What we do ----------
+     The two practices side by side from 48rem, stacked on phones. */
+  .practices {
+    display: grid;
+    gap: var(--space-4);
+    max-width: 64rem;
+    margin-inline: auto;
+  }
+  @media (min-width: 48rem) {
+    .practices {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-6);
+    }
+  }
+  .practice {
+    display: grid;
+    align-content: start;
+    gap: var(--space-3);
+    padding: clamp(1.5rem, 1rem + 2vw, 2.5rem);
+    border: 1px solid var(--color-line);
+    border-top: 3px solid var(--color-blue);
+    border-radius: var(--radius-lg);
+    background: var(--color-card);
+    box-shadow: var(--shadow-sm);
+    color: var(--color-muted);
+    line-height: 1.7;
+  }
+  .practice__title {
+    font-size: var(--text-xl);
+    color: var(--color-heading);
+  }
+  .practices__more {
+    margin-top: var(--space-8);
+    text-align: center;
   }
 
   /* ---------- Mission and vision ----------
@@ -237,14 +374,26 @@ const pad = (n: number) => String(n).padStart(2, '0');
     line-height: 1.7;
   }
 
-  /* ---------- Closing statement ---------- */
-  .closing__text {
+  /* ---------- Our direction ----------
+     The direction statement, then the closing line as the page's last word. */
+  .closing__inner {
+    display: grid;
+    justify-items: center;
+    gap: var(--space-4);
     max-width: 48rem;
-    margin-inline: auto;
     text-align: center;
-    font-size: var(--text-2xl);
-    font-weight: 700;
-    line-height: 1.35;
+  }
+  .closing__text {
+    font-size: var(--text-xl);
+    font-weight: 600;
+    line-height: 1.5;
     color: var(--color-heading);
+  }
+  .closing__tagline {
+    margin-top: var(--space-4);
+    font-size: var(--text-2xl);
+    font-weight: 800;
+    line-height: 1.25;
+    color: var(--color-accent);
   }
 </style>
