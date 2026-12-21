@@ -39,7 +39,7 @@ const client = clientLabel(project);
 const services = await serviceNames(project);
 // Video projects show their videos instead of the cover (the cover is a still from a video);
 // any extra images still appear in the gallery below.
-const showCover = Boolean(cover) && videos.length === 0;
+const showCover = Boolean(cover) && videos.length === 0 && project.data.coverInGallery;
 const gallery = showCover && cover ? [cover, ...images] : images;
 // Alt text per gallery image (cover first when shown), falling back to generic text where none is given.
 const galleryAlts = gallery.map((_, i) => {

@@ -20,14 +20,15 @@ const { projects } = Astro.props;
 
 const items = await Promise.all(
   projects.map(async (project) => {
-    const { title, cover, images, imageAlts, videos, work, tools } = project.data;
+    const { title, cover, coverInGallery, images, imageAlts, videos, work, tools } = project.data;
     const isVideo = videos.length > 0;
-    // Slides: a video project's videos; otherwise its cover followed by its gallery images.
+    // Slides: a video project's videos; otherwise its cover (unless coverInGallery is false)
+    // followed by its gallery images.
     const imageSlides = isVideo
       ? []
       : [
-          ...(cover ? [{ src: cover, alt: coverAlt(project) }] : []),
-          ...images.map((src, i) => ({ src, alt: imageAlts[i] ?? `${title}, image ${i + 2}` })),
+          ...(cover && coverInGallery ? [{ src: cover, alt: coverAlt(project) }] : []),
+          ...images.map((src, i) => ({ src, alt: imageAlts[i] ?? `${title}, image ${i + 1}` })),
         ];
     const videoSlides = await Promise.all(
       videos.map(async (v) => ({

@@ -81,6 +81,9 @@ const projects = defineCollection({
         // order as images. Without them the alt text falls back to "Cover image for <title>" /
         // "<title>, image N of M".
         coverAlt: z.string().optional(),
+        // Set false when the cover is only a framed thumbnail of a gallery image (e.g. a single
+        // flyer on a backdrop), so the full-screen viewer and gallery don't show the same design twice.
+        coverInGallery: z.boolean().default(true),
         // Videos (video projects). Files go in public/videos/ and load only when the visitor presses
         // play; each needs a poster image (a still from the video, same shape as the video).
         videos: z
