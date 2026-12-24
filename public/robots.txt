@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Update this URL when the real domain is chosen (see astro.config.mjs).
-Sitemap: https://npg-tech-solutions.vercel.app/sitemap-index.xml
+Sitemap: https://www.npgtechsolutions.com/sitemap-index.xml

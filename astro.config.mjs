@@ -32,7 +32,7 @@ const creativeSlugs = () => {
 export default defineConfig({
   // Current Vercel URL. MUST change to the real domain once one is chosen
   // (it is used for the sitemap, canonical URLs and public/robots.txt).
-  site: 'https://npg-tech-solutions.vercel.app',
+  site: 'https://www.npgtechsolutions.com',
   adapter: vercel(),
   integrations: [
     sitemap({
