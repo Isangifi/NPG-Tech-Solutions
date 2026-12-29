@@ -89,7 +89,7 @@ async function send(id: FormId, v: Values): Promise<boolean> {
     return false;
   }
   const to = CONTACT_TO_EMAIL || contact.email;
-  const from = CONTACT_FROM_EMAIL || 'onboarding@resend.dev';
+  const from = CONTACT_FROM_EMAIL || 'website@npgtechsolutions.com';
 
   try {
     const resend = new Resend(RESEND_API_KEY);
