@@ -9,9 +9,6 @@ export const site = {
 // How to reach the company. Used by the Contact page and the footer.
 export const contact = {
   email: 'support@npgtechsolutions.com',
-  phone: '+234 813 386 9304',
-  tel: '+2348133869304',
-  whatsapp: 'https://wa.me/2348133869304',
   location: 'Remotely',
 };
 

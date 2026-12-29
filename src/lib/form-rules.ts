@@ -74,13 +74,11 @@ type Thing = 'enquiry' | 'application';
 const failMessages = (thing: Thing): Record<FailReason, Message> => ({
   // Shown alongside the field errors.
   invalid: `We could not submit your ${thing}. Please check the highlighted fields and try again.`,
-  // Every field was fine, so don't send them back to the fields. The links make this work on any
+  // Every field was fine, so don't send them back to the fields. The link makes this work on any
   // page, whether or not it shows the contact details.
   send: [
-    `We couldn't send your ${thing} just now. Please try again in a few minutes, or reach us directly by `,
-    { text: 'email', href: `mailto:${contact.email}` },
-    ' or ',
-    { text: 'WhatsApp', href: contact.whatsapp },
+    `We couldn't send your ${thing} just now. Please try again in a few minutes, or email us directly at `,
+    { text: contact.email, href: `mailto:${contact.email}` },
     '.',
   ],
 });

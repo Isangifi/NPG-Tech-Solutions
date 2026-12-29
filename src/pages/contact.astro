@@ -50,15 +50,6 @@ const field = { form: 'contact', state } as const;
           <dd><a href={`mailto:${contact.email}`}>{contact.email}</a></dd>
         </div>
         <div class="details__item">
-          <dt>Telephone / WhatsApp</dt>
-          <dd>
-            <a href={`tel:${contact.tel}`}>{contact.phone}</a>
-            <a href={contact.whatsapp} class="details__wa" target="_blank" rel="noopener noreferrer">
-              Message on WhatsApp <span class="visually-hidden">(opens in a new tab)</span><span aria-hidden="true">↗</span>
-            </a>
-          </dd>
-        </div>
-        <div class="details__item">
           <dt>Operating location</dt>
           <dd>{contact.location}</dd>
         </div>
@@ -113,30 +104,18 @@ const field = { form: 'contact', state } as const;
 
 <style>
   /* ---------- Contact details (in the intro) ----------
-     Three cards in the same treatment as the jump links on /services: stacked on phones; on
-     tablets the email (the longest value) takes its own row so it never breaks mid-address;
-     one row of three from 64rem. */
+     Two cards in the same treatment as the jump links on /services: stacked on phones, side by
+     side from 40rem. */
   .details {
     display: grid;
     gap: var(--space-3);
-    width: min(100%, 60rem);
+    width: min(100%, 44rem);
     margin: 0;
   }
   @media (min-width: 40rem) {
     .details {
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: var(--space-4);
-    }
-    .details__item:first-child {
-      grid-column: 1 / -1;
-    }
-  }
-  @media (min-width: 64rem) {
-    .details {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-    .details__item:first-child {
-      grid-column: auto;
     }
   }
   .details__item {
@@ -169,10 +148,6 @@ const field = { form: 'contact', state } as const;
     color: var(--color-heading);
   }
   .details__item dd a:hover {
-    color: var(--color-accent);
-  }
-  .details__item dd .details__wa {
-    font-size: var(--text-sm);
     color: var(--color-accent);
   }
 

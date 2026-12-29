@@ -80,12 +80,6 @@ const year = new Date().getFullYear();
         <h2 class="site-footer__heading">Get in touch</h2>
         <ul role="list">
           <li><a href={`mailto:${contact.email}`}>{contact.email}</a></li>
-          <li><a href={`tel:${contact.tel}`}>{contact.phone}</a></li>
-          <li>
-            <a href={contact.whatsapp} target="_blank" rel="noopener noreferrer">
-              WhatsApp <span class="visually-hidden">(opens in a new tab)</span><span aria-hidden="true">↗</span>
-            </a>
-          </li>
           <li class="site-footer__location">Operating location: {contact.location}</li>
         </ul>
       </div>
